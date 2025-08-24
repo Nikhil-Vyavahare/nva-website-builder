@@ -185,8 +185,14 @@ Contributions are welcome! Please:
 4. Push to the branch (`git push origin feature/YourFeature`). 🚀
 5. Open a Pull Request. 📬
 
-## License 📜
-This project is licensed under the MIT License.
+## 🧑‍💻 Group Members
+
+Developed by 
+1) NIKHIL RAJU VYAVAHARE
+2) VIVEK KESHAV HAVALE
+3) ANIKET MADANLAL SUTAR
+
+---
 
 ## Contact 📧
 - **Author**: Nikhil Vyavahare
