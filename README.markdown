@@ -10,7 +10,13 @@ NVA Website Builder is a full-stack web application that leverages the Gemini AP
 - 📱 **Responsive Design**: Frontend UI adapts to various screen sizes (desktop, tablet, mobile).
 - 💾 **Database Storage**: Persist generated code in a PostgreSQL database using Spring Data JPA.
 - 🔗 **Cross-Origin Support**: Backend allows requests from the Angular frontend (localhost:4200).
+  
+## Live Preview 🌍
+You can try the application live here:
 
+👉 [**NVA Website Builder Live Demo**](https://nvawebb.web.app/)
+
+*(Replace the above link with your actual hosted website URL once deployed.)*
 ## Tech Stack 🛠️
 - **Backend**:
   - Spring Boot 🌱
