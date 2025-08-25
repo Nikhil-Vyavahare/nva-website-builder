@@ -14,9 +14,9 @@ NVA Website Builder is a full-stack web application that leverages the Gemini AP
 ## Live Preview 🌍
 You can try the application live here:
 
-👉 [**NVA Website Builder Live Demo**](https://nvawebb.web.app/)
+👉 NVA Website Builder Live Demo : https://nvawebb.web.app
 
-*(Replace the above link with your actual hosted website URL once deployed.)*
+
 ## Tech Stack 🛠️
 - **Backend**:
   - Spring Boot 🌱
